@@ -201,177 +201,115 @@ export default function Home() {
 
   </div>
 </section>
-{/* Automation Solutions */}
+{/* AI Automation Systems */}
 <section id="solutions" className="bg-black py-24 px-6">
   <div className="mx-auto max-w-7xl">
 
-    <div className="text-center">
+    <div className="text-center mb-16">
       <p className="text-blue-500 font-semibold uppercase tracking-widest">
-        Solutions We Build
+        AI AUTOMATION SYSTEMS
       </p>
-
-      <h2 className="mt-4 text-5xl font-bold">
-        AI Automation Solutions
+      <h2 className="mt-4 text-5xl font-bold text-white">
+        AI Systems That Grow Your Business
       </h2>
-
-      <p className="mt-6 mx-auto max-w-2xl text-gray-400 text-lg">
-        Every business is different. Choose the solution that best fits your needs
-        or request a custom AI automation system.
+      <p className="mt-6 max-w-3xl mx-auto text-gray-400">
+        We build custom AI automation systems that help businesses respond
+        faster, convert more leads and automate repetitive work.
       </p>
     </div>
 
-    <div className="mt-16 grid gap-8 lg:grid-cols-3">
+    <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
 
-      {/* Starter */}
-      <div className="rounded-3xl border border-zinc-800 bg-zinc-900 overflow-hidden">
+      {/* Lead Response */}
+      <div className="rounded-3xl border border-zinc-800 bg-zinc-900 p-8 hover:border-blue-500 transition">
+        <h3 className="text-2xl font-bold">Lead Response System</h3>
+        <p className="mt-2 text-gray-400">$500 Setup</p>
+        <p className="text-blue-500 font-semibold">+$250/month</p>
 
-        <img
-  src="/simple lead capture.png"
-  alt="Lead Generation System"
-  className="w-full rounded-2xl shadow-xl"
-/>
+        <ul className="mt-6 space-y-3 text-gray-300">
+          <li>✓ Lead Capture</li>
+          <li>✓ Instant Notifications</li>
+          <li>✓ Automated Follow-Ups</li>
+          <li>✓ CRM Integration</li>
+        </ul>
 
-        <div className="p-8">
-
-          <h3 className="text-3xl font-bold">
-            Starter
-          </h3>
-
-          <p className="mt-2 text-blue-500 font-semibold">
-            Starting at $50
-          </p>
-
-          <ul className="mt-8 space-y-3 text-gray-300">
-            <li>✓ Lead Form Automation</li>
-            <li>✓ Google Sheets</li>
-            <li>✓ Email Notifications</li>
-            <li>✓ Basic AI Workflow</li>
-            <li>✓ 7 Days Support</li>
-          </ul>
-
-          <a
-  href="https://wa.me/923217619048?text=I'm%20interested%20in%20your%20Starter%20package"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="block w-full rounded-xl bg-green-600 py-3 text-center font-semibold hover:bg-green-700"
->
-  Contact on WhatsApp
-</a>
-
-        </div>
+        <a
+          href="https://wa.me/923217619048?text=Hi%20Faizan,%20I'm%20interested%20in%20the%20Lead%20Response%20System."
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-8 block rounded-xl bg-blue-600 py-3 text-center font-semibold hover:bg-blue-500"
+        >
+          Request Audit
+        </a>
       </div>
 
-      {/* Standard */}
+      {/* Featured */}
+      <div className="rounded-3xl border-2 border-blue-500 bg-zinc-900 p-8 relative hover:scale-105 transition">
+        <span className="absolute right-5 top-5 rounded-full bg-blue-600 px-3 py-1 text-xs font-bold">
+          Most Popular
+        </span>
 
-      <div className="rounded-3xl border-2 border-blue-600 bg-zinc-900 overflow-hidden">
+        <h3 className="text-2xl font-bold">Patient Growth System</h3>
 
-       <img
-  src="/lead capture 2.png"
-  alt="Lead Generation System"
-  className="w-full rounded-2xl shadow-xl"
-/> 
+        <p className="mt-2 text-gray-400">$1,500 Setup</p>
 
-        <div className="p-8">
+        <p className="text-blue-500 font-semibold">
+          +$750/month
+        </p>
 
-          <div className="mb-4 inline-block rounded-full bg-blue-600 px-4 py-1 text-sm font-semibold">
-            Most Popular
-          </div>
+        <ul className="mt-6 space-y-3 text-gray-300">
+          <li>✓ AI Lead Response</li>
+          <li>✓ Patient Follow-Ups</li>
+          <li>✓ Appointment Reminders</li>
+          <li>✓ Reactivation Campaigns</li>
+          <li>✓ Workflow Optimization</li>
+        </ul>
 
-          <h3 className="text-3xl font-bold">
-            Standard
-          </h3>
-
-          <p className="mt-2 text-blue-500 font-semibold">
-            Starting at $150+
-          </p>
-
-          <ul className="mt-8 space-y-3 text-gray-300">
-            <li>✓ CRM Integration</li>
-            <li>✓ WhatsApp Automation</li>
-            <li>✓ Lead Qualification</li>
-            <li>✓ Appointment Booking</li>
-            <li>✓ 14 Days Support</li>
-          </ul>
-
-         <a
-  href="https://wa.me/923217619048?text=I'm%20interested%20in%20your%20Standard%20package"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="block w-full rounded-xl bg-green-600 py-3 text-center font-semibold hover:bg-green-700"
->
-  Contact on WhatsApp
-</a>
-
-        </div>
+        <a
+          href="https://wa.me/923217619048?text=Hi%20Faizan,%20I'd%20like%20to%20book%20a%20strategy%20call."
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-8 block rounded-xl bg-blue-600 py-3 text-center font-semibold hover:bg-blue-500"
+        >
+          Book Strategy Call
+        </a>
       </div>
 
-      {/* Premium */}
+      {/* Operations */}
+      <div className="rounded-3xl border border-zinc-800 bg-zinc-900 p-8 hover:border-blue-500 transition">
+        <h3 className="text-2xl font-bold">AI Operations System</h3>
 
-      <div className="rounded-3xl border border-zinc-800 bg-zinc-900 overflow-hidden">
+        <p className="mt-2 text-gray-400">$3,000 Setup</p>
 
-        <img
-  src="/ai powered 3.png"
-  alt="Lead Generation System"
-  className="w-full rounded-2xl shadow-xl"
-/>
-        
+        <p className="text-blue-500 font-semibold">
+          +$1,500/month
+        </p>
 
-        <div className="p-8">
+        <ul className="mt-6 space-y-3 text-gray-300">
+          <li>✓ Custom AI Workflows</li>
+          <li>✓ Advanced Integrations</li>
+          <li>✓ Internal Automation</li>
+          <li>✓ Reporting</li>
+          <li>✓ Continuous Optimization</li>
+        </ul>
 
-          <h3 className="text-3xl font-bold">
-            Premium
-          </h3>
-
-          <p className="mt-2 text-blue-500 font-semibold">
-            Starting at $400+
-          </p>
-
-          <ul className="mt-8 space-y-3 text-gray-300">
-            <li>✓ Complete AI System</li>
-            <li>✓ OpenAI Integration</li>
-            <li>✓ CRM + WhatsApp</li>
-            <li>✓ Dashboard</li>
-            <li>✓ 30 Days Priority Support</li>
-          </ul>
-
-          <a
-  href="https://wa.me/923217619048?text=I'm%20interested%20in%20your%20Premium%20package"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="block w-full rounded-xl bg-green-600 py-3 text-center font-semibold hover:bg-green-700"
->
-  Contact on WhatsApp
-</a>
-
-        </div>
+        <a
+          href="https://wa.me/923217619048?text=Hi%20Faizan,%20I'd%20like%20to%20build%20a%20custom%20AI%20System."
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-8 block rounded-xl bg-blue-600 py-3 text-center font-semibold hover:bg-blue-500"
+        >
+          Build My AI System
+        </a>
       </div>
-
-    </div>
-
-    {/* Custom Solution */}
-
-    <div className="mt-16 rounded-3xl bg-zinc-900 p-12 text-center">
-
-      <h3 className="text-4xl font-bold">
-        Need a Custom AI Solution?
-      </h3>
-
-      <p className="mt-6 text-gray-400 max-w-2xl mx-auto">
-      </p>
-
-     <a
-  href="https://wa.me/923217619048?text=I'm%20interested%20in%20Custom%20AI%20Solutions"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="rounded-xl bg-green-600 px-6 py-3 font-semibold text-white transition hover:bg-green-700"
->
-  Contact now!
-</a>
 
     </div>
 
   </div>
 </section>
+
+
+  
 {/* Testimonials */}
 <section className="bg-zinc-950 py-24 px-6">
   <div className="mx-auto max-w-7xl">
